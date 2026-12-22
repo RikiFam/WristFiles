@@ -1,0 +1,9 @@
+<resources>
+    <style name="FilesTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0C1118</item>
+        <item name="android:colorAccent">#68E4C4</item>
+        <item name="android:statusBarColor">#0C1118</item>
+        <item name="android:navigationBarColor">#0C1118</item>
+        <item name="android:windowSwipeToDismiss">false</item>
+    </style>
+</resources>

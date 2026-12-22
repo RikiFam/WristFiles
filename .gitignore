@@ -1,0 +1,7 @@
+/build/
+/private/
+*.apk
+*.jks
+*.p12
+*.key
+*.pem
